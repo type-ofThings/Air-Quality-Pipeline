@@ -44,4 +44,4 @@ for city, (lat, lon) in CITIES.items():
     save_raw("air_quality", city, fetch_air_quality(lat, lon))
     save_raw("weather", city, fetch_weather(lat, lon))
     print("done" , city)
-    
+
